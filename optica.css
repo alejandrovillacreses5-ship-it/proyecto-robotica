@@ -1,0 +1,203 @@
+/*
+genera el codigo css que sea elegante y moderno para la pagina optica.html
+*/
+/* =====================
+   RESET
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =====================
+   ESTILOS GENERALES
+===================== */
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: linear-gradient(to bottom, #f4f6f8, #e9edf2);
+    color: #333;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* =====================
+   TIPOGRAFÍA
+===================== */
+h1, h2, h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+/* =====================
+   ENCABEZADO
+===================== */
+header {
+    background: linear-gradient(135deg, #2c3e50, #1f2f3a);
+    color: #ffffff;
+    padding: 45px 20px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 2.4rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* =====================
+   SECCIONES
+===================== */
+section {
+    background: #ffffff;
+    max-width: 900px;
+    margin: 0 auto 35px;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    color: #283e4a;
+    border-left: 5px solid #e8491d;
+    padding-left: 12px;
+}
+
+/* =====================
+   ARTÍCULOS
+===================== */
+article {
+    margin-top: 25px;
+}
+
+article h3 {
+    color: #e8491d;
+    margin-bottom: 8px;
+}
+
+/* =====================
+   LISTAS
+===================== */
+section ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+section li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #555;
+}
+
+section li strong {
+    color: #e8491d;
+}
+
+/* =====================
+   IMÁGENES
+===================== */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* =====================
+   BOTONES
+===================== */
+.btn,
+.btn-volver {
+    display: inline-block;
+    background: #e8491d;
+    color: #ffffff;
+    padding: 12px 26px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn:hover,
+.btn-volver:hover {
+    background: #cf3e14;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.btn-volver.grande {
+    font-size: 1.1rem;
+    padding: 14px 34px;
+}
+
+/* =====================
+   CONTENEDOR BOTÓN INFERIOR
+===================== */
+.volver-container {
+    text-align: center;
+    margin: 45px 0;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    background: #1f2f3a;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 0;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 0.95rem;
+}
+
+/* =====================
+   ENLACES
+===================== */
+a {
+    color: #e8491d;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+    .btn-volver.grande {
+        width: 90%;
+    }
+}

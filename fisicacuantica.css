@@ -1,0 +1,128 @@
+/* 
+genera un codigo css optimizado, elegante y moderno para la pagina fisicacuantica.html
+*/
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL */
+body {
+    font-family: "Segoe UI", Verdana, sans-serif;
+    background: linear-gradient(to bottom, #f0f2f5, #e4e7eb);
+    color: #333;
+    line-height: 1.7;
+    padding: 20px;
+    padding-bottom: 120px;
+}
+
+/* BOTÓN SUPERIOR */
+.top-bar {
+    margin-bottom: 20px;
+}
+
+.btn-volver {
+    background: #e8491d;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-volver:hover {
+    background: #cf3e14;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #283e4a, #1f2f3a);
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 16px;
+    box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+    margin-bottom: 40px;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    gap: 35px;
+}
+
+/* SECCIONES */
+.section {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.section::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 30px;
+    bottom: 30px;
+    width: 6px;
+    background: linear-gradient(to bottom, #e8491d, #ff784e);
+    border-radius: 10px;
+}
+
+.section h2 {
+    padding-left: 20px;
+    margin-bottom: 20px;
+    color: #1f2f3a;
+}
+
+.section h3 {
+    padding-left: 20px;
+    margin-top: 20px;
+    color: #283e4a;
+}
+
+.section p {
+    padding-left: 20px;
+    color: #555;
+}
+
+/* BOTÓN INFERIOR */
+.volver-container {
+    text-align: center;
+}
+
+.btn-volver.grande {
+    padding: 14px 36px;
+    font-size: 1.1rem;
+}
+
+/* FOOTER */
+footer {
+    background: #1f2f3a;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .section {
+        padding: 25px;
+    }
+    header h1 {
+        font-size: 2rem;
+    }
+}
+
+
